@@ -248,13 +248,13 @@ export default function ContactPage() {
               <ContactItem
                 icon="✉"
                 title="Email"
-                value="query@terrametventures.com"
+                value="sales@transmuteindia.com"
               />
 
               <ContactItem
                 icon="◎"
                 title="Website"
-                value="www.terrametventures.com"
+                value="www.transmuteindia.com"
               />
             </div>
 
@@ -265,12 +265,12 @@ export default function ContactPage() {
               title="Our Office"
               value={
                 <>
-                  Terramet Ventures Private Limited
+                  5th floor, BSR Trendz Building, Gachibowli,
                   <br />
                   Hyderabad, Telangana, India
                   <br />
                   <a
-                    href="#"
+                    href="https://maps.app.goo.gl/8Cb3brSaBA9oHtRm9"
                     className="mt-2 inline-block text-[#b67a17] underline"
                   >
                     Get Directions →
