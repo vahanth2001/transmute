@@ -107,14 +107,6 @@ export default function SteelPipelinePage() {
               options for applications requiring structural stability, fixed
               routing and dependable pipeline performance.
             </p>
-
-            <Link
-              href="#steel-pipe"
-              className="mt-7 inline-flex items-center gap-3 bg-[#bd841d] px-7 py-4 text-[15px] font-bold text-white transition hover:bg-[#9e6c13]"
-            >
-              Explore Our Steel Solutions
-              <span className="text-lg">→</span>
-            </Link>
           </div>
         </div>
       </section>
@@ -197,14 +189,6 @@ export default function SteelPipelinePage() {
                 </ul>
               </div>
             </div>
-
-            <Link
-              href="/solutions/steel/steel-pipe"
-              className="mt-8 inline-flex w-fit items-center gap-3 bg-[#bd841d] px-7 py-4 text-[14px] font-bold text-white hover:bg-[#9e6c13]"
-            >
-              Explore Steel Pipe
-              <span className="text-lg">→</span>
-            </Link>
           </div>
         </div>
       </section>
@@ -258,14 +242,6 @@ export default function SteelPipelinePage() {
                 </ul>
               </div>
             </div>
-
-            <Link
-              href="/solutions/steel/ceramic-lined-steel"
-              className="mt-8 inline-flex w-fit items-center gap-3 bg-[#bd841d] px-7 py-4 text-[14px] font-bold text-white hover:bg-[#9e6c13]"
-            >
-              Explore Ceramic-Lined Steel Pipe
-              <span className="text-lg">→</span>
-            </Link>
           </div>
 
           <div className="relative order-1 min-h-[480px] lg:order-2">
@@ -355,14 +331,6 @@ export default function SteelPipelinePage() {
               team can help you find the right Transmute steel pipeline
               solution for your application.
             </p>
-
-            <Link
-              href="/contact"
-              className="mt-7 inline-flex items-center gap-3 bg-[#bd841d] px-7 py-4 text-[14px] font-bold text-white transition hover:bg-[#9e6c13]"
-            >
-              Talk to an Engineer
-              <span className="text-lg">→</span>
-            </Link>
           </div>
         </div>
       </section>

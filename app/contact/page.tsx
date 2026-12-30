@@ -42,14 +42,6 @@ export default function ContactPage() {
             <p className="mt-3 text-[15px] font-bold">
               Engineered for Smoother, More Reliable Flow.
             </p>
-
-            <a
-              href="#application-review"
-              className="mt-5 inline-flex bg-[#bb8220] px-7 py-3.5 text-[14px] font-semibold text-white transition hover:bg-[#9e6e18]"
-            >
-              Talk to an Engineer
-              <span className="ml-3">→</span>
-            </a>
           </div>
         </div>
 
@@ -399,14 +391,6 @@ export default function ContactPage() {
               material flow.
             </p>
           </div>
-
-          <a
-            href="#application-review"
-            className="shrink-0 bg-[#bd8420] px-8 py-4 text-[14px] font-bold text-white hover:bg-[#9f6f19]"
-          >
-            Talk to an Engineer
-            <span className="ml-3">→</span>
-          </a>
 
           <div className="hidden text-right text-white/70 lg:block">
             <p className="font-condensed text-[23px] font-bold uppercase leading-[1.05]">

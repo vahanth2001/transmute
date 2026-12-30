@@ -154,24 +154,6 @@ export default function SolutionsPage() {
               complete approach to material transfer across different
               operating conditions.
             </p>
-
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link
-                href="/solutions/flexible-hose/"
-                className="inline-flex items-center gap-3 bg-[#bd8120] px-6 py-4 text-[11px] font-bold uppercase tracking-wider text-white transition hover:bg-[#956719]"
-              >
-                Explore Flexible Solutions
-                <ArrowRight size={15} />
-              </Link>
-
-              <Link
-                href="/solutions/steel-pipeline/"
-                className="inline-flex items-center gap-3 border border-black/30 bg-white/60 px-6 py-4 text-[11px] font-bold uppercase tracking-wider transition hover:bg-black hover:text-white"
-              >
-                Explore Steel Solutions
-                <ArrowRight size={15} />
-              </Link>
-            </div>
           </div>
         </div>
 

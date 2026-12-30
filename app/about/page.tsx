@@ -600,13 +600,6 @@ export default function AboutUs() {
               >
                 Explore Our Solutions →
               </a>
-
-              <a
-                href="/contact"
-                className="border border-[#b27b20] bg-white/80 px-7 py-4 text-sm font-bold"
-              >
-                Talk to an Engineer →
-              </a>
             </div>
 
           </div>

@@ -172,12 +172,6 @@ export default function InlandDredgingPage() {
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Link
-                href="#dredging-services"
-                className="inline-flex items-center justify-center gap-4 bg-[#e2b344] px-6 py-3 text-xs font-bold text-black transition hover:bg-[#f3c85f]"
-              >
-                Explore Our Capabilities <Arrow />
-              </Link>
 
               <Link
                 href="/contact"
@@ -331,13 +325,6 @@ export default function InlandDredgingPage() {
               hoses, floating and shore pipelines, and sediment discharge
               arrangements for operational continuity and productivity.
             </p>
-
-            <Link
-              href="/solutions/flexible-hose"
-              className="mt-6 inline-flex items-center gap-3 bg-[#e1b342] px-5 py-3 text-xs font-bold text-black transition hover:bg-[#f1c95d]"
-            >
-              Explore Our Pipeline Capabilities <Arrow />
-            </Link>
           </div>
 
           <div className="rounded-lg bg-[#eeece5] p-5 sm:p-8 lg:col-span-8">
@@ -419,13 +406,6 @@ export default function InlandDredgingPage() {
               reinforced rubber hose technology, engineered for demanding
               dredging and abrasive slurry transportation applications.
             </p>
-
-            <Link
-              href="/solutions/flexible-hose"
-              className="mt-6 inline-flex items-center gap-3 border border-[#c69b3e] px-5 py-3 text-xs font-bold text-[#e3b548] transition hover:bg-[#c69b3e] hover:text-black"
-            >
-              Discover Our Hose Technology <Arrow />
-            </Link>
           </div>
 
           <div className="space-y-5 border-l border-[#a47e30] pl-6 lg:col-span-3">
@@ -475,26 +455,6 @@ export default function InlandDredgingPage() {
               supported by engineered discharge systems and project-specific
               deployment planning.
             </p>
-          </div>
-
-          <div className="rounded-xl bg-[#eeece5] p-5 lg:col-span-5">
-            <h3 className="mb-5 text-xs font-bold uppercase tracking-wide">
-              Identified Dredger Units
-            </h3>
-
-            <div className="grid grid-cols-3 gap-3 sm:grid-cols-5">
-              {equipment.map((unit) => (
-                <div
-                  key={unit}
-                  className="flex flex-col items-center justify-center rounded-lg bg-white p-3 shadow-sm"
-                >
-                  <span className="text-2xl text-[#303833]">⚓</span>
-                  <span className="mt-3 text-[10px] font-extrabold">
-                    {unit}
-                  </span>
-                </div>
-              ))}
-            </div>
           </div>
 
           <div className="lg:col-span-3">
@@ -610,13 +570,6 @@ export default function InlandDredgingPage() {
             slurry transportation, our team is ready to discuss your
             project requirements.
           </div>
-
-          <Link
-            href="/contact"
-            className="inline-flex shrink-0 items-center gap-4 bg-[#e2b343] px-7 py-4 text-xs font-extrabold text-black transition hover:bg-[#f4ca60]"
-          >
-            Discuss Your Project <Arrow />
-          </Link>
 
         </div>
       </section>

@@ -63,14 +63,6 @@ export default function FlexibleHosePage() {
             <p className="mt-5 text-[16px] font-bold">
               Two engineered solutions. One Transmute standard.
             </p>
-
-            <Link
-              href="#rubber-hose"
-              className="mt-7 inline-flex bg-[#bf811b] px-7 py-4 text-[14px] font-bold text-white transition hover:bg-[#9e6813]"
-            >
-              Explore Our Flexible Solutions
-              <span className="ml-3">→</span>
-            </Link>
           </div>
         </div>
 
@@ -188,13 +180,6 @@ export default function FlexibleHosePage() {
               </div>
             </div>
 
-            <Link
-              href="/contact"
-              className="mt-8 inline-flex bg-[#bd7d17] px-7 py-4 text-[14px] font-bold text-white hover:bg-[#9e6813]"
-            >
-              Explore Rubber Hose
-              <span className="ml-3">→</span>
-            </Link>
           </div>
         </div>
       </section>
@@ -251,14 +236,6 @@ export default function FlexibleHosePage() {
                 </ul>
               </div>
             </div>
-
-            <Link
-              href="/contact"
-              className="mt-8 inline-flex bg-[#bd7d17] px-7 py-4 text-[14px] font-bold text-white hover:bg-[#9e6813]"
-            >
-              Explore Ceramic-Lined Rubber Hose
-              <span className="ml-3">→</span>
-            </Link>
           </div>
         </div>
 
@@ -315,14 +292,6 @@ export default function FlexibleHosePage() {
                 specific operating challenge, our team can help you find the
                 right Transmute flexible hose solution for your application.
               </p>
-
-              <Link
-                href="/contact"
-                className="mt-8 inline-flex bg-[#bd7d17] px-7 py-4 text-[14px] font-bold text-white hover:bg-[#9e6813]"
-              >
-                Talk to an Engineer
-                <span className="ml-3">→</span>
-              </Link>
             </div>
 
             {/* APPLICATION CARDS */}

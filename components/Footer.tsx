@@ -22,7 +22,6 @@ export default function Footer() {
           <Link href="/about">About Us</Link>
           <Link href="/solutions">Solutions</Link>
           <Link href="/applications">Applications</Link>
-          <Link href="/insights">Insights</Link>
           <Link href="/contact">Contact Us</Link>
         </nav>
 

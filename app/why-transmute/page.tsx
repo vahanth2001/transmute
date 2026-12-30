@@ -110,13 +110,6 @@ export default function WhyUsPage() {
             </p>
 
             <div className="mt-7 flex flex-wrap gap-4">
-              <Link
-                href="/solutions"
-                className="inline-flex items-center justify-center bg-[#c08a24] px-7 py-3.5 text-[13px] font-bold text-white transition hover:bg-[#a87518]"
-              >
-                Explore Our Solutions
-                <span className="ml-3 text-lg">→</span>
-              </Link>
 
               <Link
                 href="/contact"

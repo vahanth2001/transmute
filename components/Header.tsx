@@ -7,7 +7,6 @@ const navItems = [
   { label: "About Us", href: "/about" },
     { label: "Applications", href: "/applications" },
     { label: "Why us", href:"/why-transmute"},
-  { label: "Insights", href: "/insights" },
   { label: "Contact Us", href: "/contact" },
 ];
 

@@ -125,24 +125,6 @@ export default function ApplicationsPage() {
               Transmute helps create transfer systems that support smoother
               flow, stronger reliability and long-term operational performance.
             </p>
-
-            <div className="mt-7 flex flex-wrap gap-3">
-              <Link
-                href="#industries"
-                className="inline-flex items-center gap-3 bg-[#bd841d] px-7 py-4 text-[14px] font-bold text-white transition hover:bg-[#9d6c13]"
-              >
-                Explore Applications
-                <span className="text-lg">→</span>
-              </Link>
-
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-3 border border-[#bd841d] bg-white/60 px-7 py-4 text-[14px] font-bold text-[#22272b] transition hover:bg-white"
-              >
-                Talk to an Engineer
-                <span className="text-lg">→</span>
-              </Link>
-            </div>
           </div>
 
           <div className="absolute bottom-8 right-8 hidden max-w-[190px] border-l-4 border-[#bd841d] pl-5 text-white lg:block">
@@ -404,14 +386,6 @@ export default function ApplicationsPage() {
             </p>
 
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-3 bg-[#bd841d] px-7 py-4 text-[14px] font-bold text-white hover:bg-[#9d6c13]"
-              >
-                Talk to an Engineer
-                <span>→</span>
-              </Link>
-
               <Link
                 href="/solutions"
                 className="inline-flex items-center gap-3 border border-white/60 px-7 py-4 text-[14px] font-bold text-white hover:bg-white/10"
